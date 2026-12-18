@@ -22,8 +22,8 @@ const ArrowIcon = () => (
 const tools: Tool[] = [
   {
     id: "dummyflights",
-    name: "Dummy Flights",
-    tagline: "Sample Itinerary · Educational",
+    name: "Dfly",
+    tagline: "Itinerary PDF Mockups · MCP",
     image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">
@@ -32,7 +32,7 @@ const tools: Tool[] = [
         <path d="M11 31h18" stroke="#fbbf24" strokeWidth="1.8" strokeLinecap="round" />
       </svg>
     ),
-    href: "https://zulqurnainj.com/dummyflights/",
+    href: "https://pdfs.zulqurnainj.com/flights",
     badge: "Live",
   },
   {
@@ -70,9 +70,9 @@ const tools: Tool[] = [
     badge: "Live",
   },
   {
-    id: "notepackz",
-    name: "NotePackz",
-    tagline: "Write · Store · Share",
+    id: "notes",
+    name: "Notes",
+    tagline: "Write · Organise · Share · MCP",
     image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">
@@ -83,7 +83,7 @@ const tools: Tool[] = [
         <path d="M27.5 29h5M30 26.5v5" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" />
       </svg>
     ),
-    href: "https://notepad.zulqurnainj.com",
+    href: "https://notes.zulqurnainj.com",
     badge: "Live",
   },
 ];

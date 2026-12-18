@@ -200,35 +200,24 @@ const projects: Project[] = [
 
   // ── Personal / SaaS ─────────────────────────────────────────────────────────
   {
-    name: "NotePackz",
+    name: "Notes",
     description:
-      "Online notepad SaaS with rich text editor, folder organisation, tagging, and team collaboration. Three-tier pricing with free tier.",
-    platform: "Web · SaaS",
-    tools: ["Next.js 15", "MySQL", "TypeScript", "Tailwind CSS", "PM2"],
-    images: [P("notepackz-1.jpg")],
-    storeUrl: "https://notepad.zulqurnainj.com",
+      "Online notepad SaaS: write, organise in folders and categories, and share unlimited links. Lifetime plan adds export to PDF/Word/Markdown, format conversion and a private MCP link so Claude can read and write your notes.",
+    platform: "Web · SaaS · MCP",
+    tools: ["Next.js 15", "TypeScript", "PocketBase", "Tailwind CSS", "MCP", "pdfmake"],
+    images: [P("notes-1.jpg"), P("notes-2.jpg")],
+    storeUrl: "https://notes.zulqurnainj.com",
     storeLabel: "Open App",
     category: "personal",
   },
   {
-    name: "ZBuyMe",
+    name: "Dfly",
     description:
-      "Real estate marketplace for Malaysia and Pakistan — property listings, smart search, agent contact forms, and multi-currency support.",
-    platform: "Web · SaaS",
-    tools: ["FastAPI", "Python", "Jinja2", "PocketBase", "Nginx"],
-    images: [P("zbuyme-1.jpg"), P("zbuyme-2.jpg")],
-    storeUrl: "https://zbuyme.com",
-    storeLabel: "Open Site",
-    category: "personal",
-  },
-  {
-    name: "DummyFlights",
-    description:
-      "Instant flight reservation PDFs for visa applications — real airline data, verified format, generated in minutes with no account required.",
-    platform: "Web",
-    tools: ["FastAPI", "Python", "PostgreSQL", "Nginx", "PM2"],
-    images: [P("dummyflights-1.jpg"), P("dummyflights-2.jpg")],
-    storeUrl: "https://dummyflight.zulqurnainj.com",
+      "Flight itinerary PDF mockup tool — search live schedules, pick a flight and download a polished, clearly marked sample PDF. Includes an MCP server so AI assistants can generate samples.",
+    platform: "Web · MCP",
+    tools: ["FastAPI", "Python", "PocketBase", "Nginx", "MCP"],
+    images: [P("dfly-1.jpg")],
+    storeUrl: "https://pdfs.zulqurnainj.com/flights",
     storeLabel: "Open App",
     category: "personal",
   },

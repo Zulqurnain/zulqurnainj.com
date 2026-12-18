@@ -15,6 +15,8 @@ Tech: React Native, Flutter, Swift, Kotlin, iOS, Android
 
 ## Web / SaaS Projects
 
+- **Notes** — Online notepad SaaS with folders, categories, unlimited share links, export/convert and an MCP link (https://notes.zulqurnainj.com)
+- **Dfly** — Flight itinerary PDF mockup tool with live schedule search and MCP (https://pdfs.zulqurnainj.com/flights)
 - **Prompt Health Checker** — AI-powered SaaS tool that analyses prompt quality and suggests improvements
 - **Text To Leads Extractor** — Web SaaS for automatically extracting and formatting lead data from raw text
 - **Personal Portfolio** — This site (Next.js static export, self-hosted)

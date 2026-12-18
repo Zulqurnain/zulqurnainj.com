@@ -23,7 +23,7 @@ export function NotepadRedirectClient({ target }: { target: string }) {
         }}
       >
         <p style={{ fontSize: 14, color: "#6b7a8d", margin: 0 }}>
-          Redirecting to NotePackz…
+          Redirecting to Notes…
         </p>
         <a href={target} style={{ fontSize: 14, color: "#2563eb" }}>
           Click here if not redirected

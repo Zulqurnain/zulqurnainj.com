@@ -47,6 +47,8 @@ Full gallery: https://zulqurnainj.com/projects
 - Banking App — mobile banking with biometric auth and instant transfers
 - Ride-sharing App — transit booking with real-time tracking
 - Delivery App — last-mile delivery for iOS and Android
+- Notes — online notepad SaaS with share links, export and MCP: https://notes.zulqurnainj.com
+- Dfly — flight itinerary PDF mockups with MCP: https://pdfs.zulqurnainj.com/flights
 - PromptHealth Checker — AI SaaS tool for prompt quality analysis
 - Text To Leads Extractor — web SaaS for extracting leads from text
 - Delete All Messages by Z — Chrome extension for bulk-deleting Facebook Messenger threads

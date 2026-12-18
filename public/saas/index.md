@@ -6,6 +6,12 @@ AI-powered tools and browser extensions built to solve real productivity problem
 
 ## Live SaaS Tools
 
+- **Notes** — Online notepad SaaS: folders, categories, unlimited share links; Lifetime adds PDF/Word/Markdown export, format conversion and a private MCP link for Claude
+  URL: https://notes.zulqurnainj.com
+
+- **Dfly** — Flight itinerary PDF mockups (clearly marked samples) with live schedule search and an MCP server for AI assistants
+  URL: https://pdfs.zulqurnainj.com/flights
+
 - **Prompt Health Checker** — Analyses AI prompt quality, scores clarity and specificity, suggests improvements
   URL: https://github.com/Zulqurnain/prompt-health-checker
 
