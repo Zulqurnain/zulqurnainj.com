@@ -70,6 +70,23 @@ const tools: Tool[] = [
     badge: "Live",
   },
   {
+    id: "exptracker",
+    name: "EXP Tracker",
+    tagline: "Upload · Extract · Ask · Share",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    icon: (
+      <svg viewBox="0 0 40 40" className="size-8" fill="none">
+        <rect width="40" height="40" rx="10" fill="#fef3c7" />
+        <rect x="9" y="7" width="16" height="24" rx="2" stroke="#d97706" strokeWidth="1.8" />
+        <path d="M13 13h8M13 17h8M13 21h5" stroke="#fbbf24" strokeWidth="1.8" strokeLinecap="round" />
+        <circle cx="29" cy="28" r="7" fill="#059669" />
+        <path d="M29 24.5v7M31 26c-.5-.7-1.2-1-2-1-1.1 0-2 .6-2 1.5s.9 1.3 2 1.5 2 .6 2 1.5-.9 1.5-2 1.5c-.8 0-1.6-.3-2-1" stroke="#fff" strokeWidth="1.3" strokeLinecap="round" />
+      </svg>
+    ),
+    href: "https://exptracker.zulqurnainj.com",
+    badge: "Live",
+  },
+  {
     id: "notes",
     name: "Notes",
     tagline: "Write · Organise · Share · MCP",

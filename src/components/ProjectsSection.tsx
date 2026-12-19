@@ -200,6 +200,17 @@ const projects: Project[] = [
 
   // ── Personal / SaaS ─────────────────────────────────────────────────────────
   {
+    name: "EXP Tracker",
+    description:
+      "Self-hosted AI expense tracker: drop in a receipt photo, PDF, Excel, link, voice note or text and it extracts and categorises every expense. Animated dashboard and map, Ask in English or Urdu, private share links, WhatsApp and tax reports, and a per-user MCP link.",
+    platform: "Web · PWA · AI · MCP",
+    tools: ["Next.js 15", "TypeScript", "PostgreSQL", "Python", "FastAPI", "Ollama", "Whisper", "OCR", "ECharts", "MCP"],
+    images: [P("exptracker-1.jpg"), P("exptracker-2.jpg")],
+    storeUrl: "https://exptracker.zulqurnainj.com",
+    storeLabel: "Open App",
+    category: "personal",
+  },
+  {
     name: "Notes",
     description:
       "Online notepad SaaS: write, organise in folders and categories, and share unlimited links. Lifetime plan adds export to PDF/Word/Markdown, format conversion and a private MCP link so Claude can read and write your notes.",

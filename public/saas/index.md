@@ -6,6 +6,9 @@ AI-powered tools and browser extensions built to solve real productivity problem
 
 ## Live SaaS Tools
 
+- **EXP Tracker** — Self-hosted AI expense tracker: receipts, PDFs, Office files, links and voice notes become categorised expenses; animated dashboard and map, Ask in English/Urdu/Roman Urdu, private read-only share links, WhatsApp/PDF/tax reports, per-user MCP link
+  URL: https://exptracker.zulqurnainj.com
+
 - **Notes** — Online notepad SaaS: folders, categories, unlimited share links; Lifetime adds PDF/Word/Markdown export, format conversion and a private MCP link for Claude
   URL: https://notes.zulqurnainj.com
 
