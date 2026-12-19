@@ -84,7 +84,7 @@ A manual fallback script (`scripts/deploy-portfolio.sh`) exists on the server fo
 
 ## Recent changes
 
-- 2026-12-19: nginx/zulqurnainj.com.conf now includes the `/mymds/` proxy route (with rate limits on its login, signup and share-unlock endpoints; zones in `nginx/conf.d-mymds-limits.conf`, installed on the server as `/etc/nginx/conf.d/mymds-limits.conf`) and the IndexNow key route. The deploy syncs this file over the live vhost, so routes that existed only on the server were being wiped (myMDs went down after the 12-18/12-19 deploys).
+- 2026-12-19: nginx/zulqurnainj.com.conf now includes the `/mymds/` proxy route (with rate limits on its login, signup and share-unlock endpoints; zones in `nginx/conf.d-mymds-limits.conf`, installed on the server as `/etc/nginx/conf.d/mymds-limits.conf`) , the myMDs MCP connector route (`/mymds/mcp`, not logged) and the IndexNow key route. The deploy syncs this file over the live vhost, so routes that existed only on the server were being wiped (myMDs went down after the 12-18/12-19 deploys).
 - 2026-12-19: Added **EXP Tracker** (exptracker.zulqurnainj.com) to Projects and SaaS sections with two screenshots; projects.md, saas.md and llms.txt list it.
 - 2026-12-18: Projects + SaaS sections updated: NotePackz → **Notes** (notes.zulqurnainj.com, new screenshots, MCP), DummyFlights → **Dfly** (pdfs.zulqurnainj.com/flights), retired ZBuyMe removed; /notepad redirect now points at notes.zulqurnainj.com; projects.md, saas.md and llms.txt list both.
 - 2026-11-01: Moved the side floating social buttons (Call, Email, WhatsApp, Telegram, Discord) into the footer, added a "Download CV" button there, and removed the `FloatingContact` component. The floating AI-assistant button (`/assistant/static/widget.js`) is unchanged.
