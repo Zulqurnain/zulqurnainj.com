@@ -84,6 +84,7 @@ A manual fallback script (`scripts/deploy-portfolio.sh`) exists on the server fo
 
 ## Recent changes
 
+- 2026-12-23: nginx config: sign-in to the server panel (`/admin/login`) takes at most 10 tries a minute per address; the panel accepts uploads up to 6 MB so a 5 MB CV fits. Both are in `nginx/zulqurnainj.com.conf`, no other server file is needed.
 - 2026-12-23: EXP Tracker is now shown as **Where I Spend** and links to wis.zulqurnainj.com; Dfly links go to dfly.zulqurnainj.com.
 - 2026-12-23: Dfly links and the /dummyflights redirect point to its new address, dfly.zulqurnainj.com.
 - 2026-12-19: EXP Tracker screenshots replaced with the redesigned (pine, stone, brass) homepage and dashboard.
