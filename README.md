@@ -84,6 +84,7 @@ A manual fallback script (`scripts/deploy-portfolio.sh`) exists on the server fo
 
 ## Recent changes
 
+- 2026-12-23: Dfly links and the /dummyflights redirect point to its new address, dfly.zulqurnainj.com.
 - 2026-12-19: EXP Tracker screenshots replaced with the redesigned (pine, stone, brass) homepage and dashboard.
 - 2026-12-19: nginx/zulqurnainj.com.conf now includes the `/mymds/` proxy route (with rate limits on its login, signup and share-unlock endpoints; zones in `nginx/conf.d-mymds-limits.conf`, installed on the server as `/etc/nginx/conf.d/mymds-limits.conf`) , the myMDs MCP connector route (`/mymds/mcp`, not logged) and the IndexNow key route. The deploy syncs this file over the live vhost, so routes that existed only on the server were being wiped (myMDs went down after the 12-18/12-19 deploys).
 - 2026-12-19: Added **EXP Tracker** (exptracker.zulqurnainj.com) to Projects and SaaS sections with two screenshots; projects.md, saas.md and llms.txt list it.

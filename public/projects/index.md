@@ -17,7 +17,7 @@ Tech: React Native, Flutter, Swift, Kotlin, iOS, Android
 
 - **EXP Tracker** — Self-hosted AI expense tracker: upload anything (receipts, PDFs, Excel, links, voice), auto-categorised, animated dashboard, Ask in English/Urdu, private share links and MCP (https://exptracker.zulqurnainj.com)
 - **Notes** — Online notepad SaaS with folders, categories, unlimited share links, export/convert and an MCP link (https://notes.zulqurnainj.com)
-- **Dfly** — Flight itinerary PDF mockup tool with live schedule search and MCP (https://pdfs.zulqurnainj.com/flights)
+- **Dfly** — Flight itinerary PDF mockup tool with live schedule search and MCP (https://dfly.zulqurnainj.com)
 - **Prompt Health Checker** — AI-powered SaaS tool that analyses prompt quality and suggests improvements
 - **Text To Leads Extractor** — Web SaaS for automatically extracting and formatting lead data from raw text
 - **Personal Portfolio** — This site (Next.js static export, self-hosted)

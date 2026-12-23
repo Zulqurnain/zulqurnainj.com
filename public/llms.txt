@@ -49,7 +49,7 @@ Full gallery: https://zulqurnainj.com/projects
 - Delivery App — last-mile delivery for iOS and Android
 - EXP Tracker — self-hosted AI expense tracker (upload anything, Ask in English/Urdu, share links, MCP): https://exptracker.zulqurnainj.com
 - Notes — online notepad SaaS with share links, export and MCP: https://notes.zulqurnainj.com
-- Dfly — flight itinerary PDF mockups with MCP: https://pdfs.zulqurnainj.com/flights
+- Dfly — flight itinerary PDF mockups with MCP: https://dfly.zulqurnainj.com
 - PromptHealth Checker — AI SaaS tool for prompt quality analysis
 - Text To Leads Extractor — web SaaS for extracting leads from text
 - Delete All Messages by Z — Chrome extension for bulk-deleting Facebook Messenger threads

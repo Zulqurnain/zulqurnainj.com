@@ -32,7 +32,7 @@ const tools: Tool[] = [
         <path d="M11 31h18" stroke="#fbbf24" strokeWidth="1.8" strokeLinecap="round" />
       </svg>
     ),
-    href: "https://pdfs.zulqurnainj.com/flights",
+    href: "https://dfly.zulqurnainj.com",
     badge: "Live",
   },
   {

@@ -228,7 +228,7 @@ const projects: Project[] = [
     platform: "Web · MCP",
     tools: ["FastAPI", "Python", "PocketBase", "Nginx", "MCP"],
     images: [P("dfly-1.jpg")],
-    storeUrl: "https://pdfs.zulqurnainj.com/flights",
+    storeUrl: "https://dfly.zulqurnainj.com",
     storeLabel: "Open App",
     category: "personal",
   },
