@@ -71,7 +71,7 @@ const tools: Tool[] = [
   },
   {
     id: "exptracker",
-    name: "EXP Tracker",
+    name: "Where I Spend",
     tagline: "Upload · Extract · Ask · Share",
     image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
     icon: (
@@ -83,7 +83,7 @@ const tools: Tool[] = [
         <path d="M29 24.5v7M31 26c-.5-.7-1.2-1-2-1-1.1 0-2 .6-2 1.5s.9 1.3 2 1.5 2 .6 2 1.5-.9 1.5-2 1.5c-.8 0-1.6-.3-2-1" stroke="#fff" strokeWidth="1.3" strokeLinecap="round" />
       </svg>
     ),
-    href: "https://exptracker.zulqurnainj.com",
+    href: "https://wis.zulqurnainj.com",
     badge: "Live",
   },
   {

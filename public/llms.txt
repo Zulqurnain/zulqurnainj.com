@@ -47,7 +47,7 @@ Full gallery: https://zulqurnainj.com/projects
 - Banking App — mobile banking with biometric auth and instant transfers
 - Ride-sharing App — transit booking with real-time tracking
 - Delivery App — last-mile delivery for iOS and Android
-- EXP Tracker — self-hosted AI expense tracker (upload anything, Ask in English/Urdu, share links, MCP): https://exptracker.zulqurnainj.com
+- Where I Spend — self-hosted AI expense tracker (upload anything, Ask in English/Urdu, share links, MCP): https://wis.zulqurnainj.com
 - Notes — online notepad SaaS with share links, export and MCP: https://notes.zulqurnainj.com
 - Dfly — flight itinerary PDF mockups with MCP: https://dfly.zulqurnainj.com
 - PromptHealth Checker — AI SaaS tool for prompt quality analysis
