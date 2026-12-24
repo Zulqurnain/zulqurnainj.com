@@ -204,7 +204,6 @@ export default function ServicesPage() {
                     <div className="flex flex-col gap-3">
                       {svc.features.map((f) => (
                         <div key={f.title} className="flex gap-3 items-start">
-                          <span className="shrink-0 mt-1 size-1.5 rounded-full bg-olive-400 dark:bg-olive-600" />
                           <div>
                             <p className="text-sm font-semibold text-olive-800 dark:text-olive-100">{f.title}</p>
                             <p className="text-xs text-olive-600 dark:text-olive-400 leading-relaxed mt-0.5">{f.desc}</p>

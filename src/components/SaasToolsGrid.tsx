@@ -151,7 +151,6 @@ function ToolCard({ tool }: { tool: Tool }) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
         {/* Badge */}
         <span className={`absolute top-2.5 right-2.5 text-[10px] font-bold px-2 py-0.5 rounded-full ${badgeStyles[tool.badge]}`}>
-          {tool.badge === "Live" && <span className="inline-block w-1.5 h-1.5 rounded-full bg-white mr-1 animate-pulse align-middle" />}
           {tool.badge}
         </span>
       </div>
