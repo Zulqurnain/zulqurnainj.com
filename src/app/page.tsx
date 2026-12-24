@@ -19,8 +19,8 @@ export const metadata: Metadata = {
 const skills = [
   { label: "React Native", cat: "mobile" },
   { label: "Flutter", cat: "mobile" },
-  { label: "iOS · Swift", cat: "mobile" },
-  { label: "Android · Kotlin", cat: "mobile" },
+  { label: "iOS, Swift", cat: "mobile" },
+  { label: "Android, Kotlin", cat: "mobile" },
   { label: "Next.js", cat: "web" },
   { label: "React", cat: "web" },
   { label: "NestJS", cat: "web" },

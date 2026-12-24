@@ -8,18 +8,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://zulqurnainj.com/services/mobile-developer" },
   openGraph: {
     url: "https://zulqurnainj.com/services/mobile-developer",
-    title: "Expert Mobile Developer — React Native · Flutter · iOS · Android",
+    title: "Expert Mobile Developer — React Native, Flutter, iOS, Android",
     description: "15+ shipped consumer apps. React Native, Flutter, Swift, Kotlin. Full-lifecycle mobile development — from design to App Store.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
-  twitter: { card: "summary_large_image", title: "Expert Mobile Developer", description: "React Native · Flutter · iOS · Android. 15+ apps shipped." },
+  twitter: { card: "summary_large_image", title: "Expert Mobile Developer", description: "React Native, Flutter, iOS, Android. 15+ apps shipped." },
 };
 
 const skills = [
   { name: "React Native", level: 5, desc: "Cross-platform apps with native performance. Custom modules, animations, Expo and bare workflow." },
   { name: "Flutter", level: 5, desc: "Beautiful, expressive UIs that feel native on both platforms. Dart, BLoC, Riverpod." },
-  { name: "iOS · Swift · SwiftUI", level: 4, desc: "Full native iOS apps. UIKit, SwiftUI, Core Data, push notifications, App Store submission." },
-  { name: "Android · Kotlin · Compose", level: 5, desc: "Modern Android with Jetpack Compose, MVVM, Room, coroutines, and Play Store publishing." },
+  { name: "iOS, Swift, SwiftUI", level: 4, desc: "Full native iOS apps. UIKit, SwiftUI, Core Data, push notifications, App Store submission." },
+  { name: "Android, Kotlin, Compose", level: 5, desc: "Modern Android with Jetpack Compose, MVVM, Room, coroutines, and Play Store publishing." },
   { name: "Backend Integration", level: 5, desc: "REST, GraphQL, WebSockets, Firebase, and custom APIs. I build the backend too if needed." },
   { name: "Security", level: 4, desc: "Certificate pinning, code obfuscation, Frida countermeasures, and secure storage." },
 ];
@@ -47,12 +47,12 @@ const industries = [
 ];
 
 const projects = [
-  { label: "Mobile wallet for millions of users", stack: "React Native · Spring Boot · AWS", platform: "iOS & Android" },
-  { label: "Shopping app with AI-powered search", stack: "React Native · Flutter · Python · Pinecone", platform: "iOS & Android" },
-  { label: "Banking app with SWIFT integration", stack: "React Native · Java · Oracle DB", platform: "iOS & Android" },
-  { label: "Mass-transit booking & real-time tracking", stack: "Swift · SwiftUI · Kotlin · Compose · GCP", platform: "iOS & Android" },
-  { label: "HR & workforce management platform", stack: "Flutter · Laravel · MySQL", platform: "iOS & Android" },
-  { label: "On-demand delivery with security hardening", stack: "Kotlin · Jetpack Compose · Frida", platform: "Android" },
+  { label: "Mobile wallet for millions of users", stack: "React Native, Spring Boot, AWS", platform: "iOS & Android" },
+  { label: "Shopping app with AI-powered search", stack: "React Native, Flutter, Python, Pinecone", platform: "iOS & Android" },
+  { label: "Banking app with SWIFT integration", stack: "React Native, Java, Oracle DB", platform: "iOS & Android" },
+  { label: "Mass-transit booking & real-time tracking", stack: "Swift, SwiftUI, Kotlin, Compose, GCP", platform: "iOS & Android" },
+  { label: "HR & workforce management platform", stack: "Flutter, Laravel, MySQL", platform: "iOS & Android" },
+  { label: "On-demand delivery with security hardening", stack: "Kotlin, Jetpack Compose, Frida", platform: "Android" },
 ];
 
 export default function MobileDeveloperPage() {

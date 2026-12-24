@@ -55,7 +55,7 @@ export default function SaasPage() {
               SaaS Tools
             </h2>
             <span className="text-xs text-stone-500 dark:text-olive-400 font-medium bg-stone-100 dark:bg-olive-800 px-2.5 py-1 rounded-full">
-              4 live · 4 in development
+              Five live tools
             </span>
           </div>
           <p className="text-sm text-stone-600 dark:text-olive-400 max-w-xl leading-relaxed">
@@ -117,7 +117,6 @@ export default function SaasPage() {
               </div>
               <div className="flex items-center gap-3 text-xs text-olive-500">
                 <span>{chromeExtension.category}</span>
-                <span>·</span>
                 <span>{chromeExtension.platform}</span>
               </div>
             </div>

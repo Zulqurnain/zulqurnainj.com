@@ -23,7 +23,7 @@ const tools: Tool[] = [
   {
     id: "dummyflights",
     name: "Dfly",
-    tagline: "Itinerary PDF Mockups · MCP",
+    tagline: "Itinerary PDF Mockups, MCP",
     image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">
@@ -38,7 +38,7 @@ const tools: Tool[] = [
   {
     id: "prompt-health-checker",
     name: "Prompt Health Checker",
-    tagline: "Score · Analyze · Strengthen",
+    tagline: "Score, Analyze, Strengthen",
     image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">
@@ -55,7 +55,7 @@ const tools: Tool[] = [
   {
     id: "text-to-leads",
     name: "Text To Leads Extractor",
-    tagline: "Paste · Extract · Connect",
+    tagline: "Paste, Extract, Connect",
     image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">
@@ -72,7 +72,7 @@ const tools: Tool[] = [
   {
     id: "exptracker",
     name: "Where I Spend",
-    tagline: "Upload · Extract · Ask · Share",
+    tagline: "Upload, Extract, Ask, Share",
     image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">
@@ -89,7 +89,7 @@ const tools: Tool[] = [
   {
     id: "notes",
     name: "Notes",
-    tagline: "Write · Organise · Share · MCP",
+    tagline: "Write, Organise, Share, MCP",
     image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=80",
     icon: (
       <svg viewBox="0 0 40 40" className="size-8" fill="none">

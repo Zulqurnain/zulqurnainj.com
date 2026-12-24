@@ -80,9 +80,7 @@ function StripSection() {
           <a href={REPO_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 text-olive-700 dark:text-olive-200">
             github.com/Zulqurnain/on-device-llm-rn
           </a>
-          <span className="text-olive-400 dark:text-olive-500">·</span>
           <span className="text-olive-700 dark:text-olive-200">zulqurnainj.com/on-device</span>
-          <span className="text-olive-400 dark:text-olive-500">·</span>
           <span className="text-olive-700 dark:text-olive-200">linkedin.com/in/zulqurnainj</span>
         </div>
         <p className="text-xs text-olive-500 dark:text-olive-400">
@@ -113,7 +111,7 @@ export default function OnDevicePage() {
 
         <section className="animate-in animate-delay-2 flex flex-col gap-4 w-full">
           <span className="inline-flex w-fit items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300">
-            AI × Mobile · Edge Inference
+            AI × Mobile, Edge Inference
           </span>
           <h2 className="font-semibold text-3xl sm:text-4xl text-olive-800 dark:text-olive-100 leading-tight">
             A real LLM, running entirely on the phone.

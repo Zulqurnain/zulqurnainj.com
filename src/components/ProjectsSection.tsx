@@ -19,7 +19,7 @@ const projects: Project[] = [
     name: "Genius Drills",
     description:
       "AI-powered K-12 math practice platform that builds speed, accuracy, and confidence through adaptive interactive drills with real-time feedback.",
-    platform: "Web · AI",
+    platform: "Web, AI",
     tools: ["Next.js", "React", "OpenAI", "RAG", "Kafka", "AWS ECS", "TypeScript"],
     images: [P("genius-drills-1.jpg")],
     storeUrl: "https://geniusdrills.com",
@@ -74,7 +74,7 @@ const projects: Project[] = [
     name: "Rechat",
     description:
       "AI-powered real estate operating system — CRM, marketing automation, and transaction management platform for real estate teams and brokerages.",
-    platform: "Web · AI",
+    platform: "Web, AI",
     tools: ["React", "Node.js", "TypeScript", "AI/ML", "PostgreSQL", "AWS"],
     images: [P("rechat-1.jpg"), P("rechat-2.jpg")],
     storeUrl: "https://rechat.com",
@@ -203,7 +203,7 @@ const projects: Project[] = [
     name: "Where I Spend",
     description:
       "Self-hosted AI expense tracker: drop in a receipt photo, PDF, Excel, link, voice note or text and it extracts and categorises every expense. Animated dashboard and map, Ask in English or Urdu, private share links, WhatsApp and tax reports, and a per-user MCP link.",
-    platform: "Web · PWA · AI · MCP",
+    platform: "Web, PWA, AI, MCP",
     tools: ["Next.js 15", "TypeScript", "PostgreSQL", "Python", "FastAPI", "Ollama", "Whisper", "OCR", "ECharts", "MCP"],
     images: [P("exptracker-1.jpg"), P("exptracker-2.jpg")],
     storeUrl: "https://wis.zulqurnainj.com",
@@ -214,7 +214,7 @@ const projects: Project[] = [
     name: "Notes",
     description:
       "Online notepad SaaS: write, organise in folders and categories, and share unlimited links. Lifetime plan adds export to PDF/Word/Markdown, format conversion and a private MCP link so Claude can read and write your notes.",
-    platform: "Web · SaaS · MCP",
+    platform: "Web, SaaS, MCP",
     tools: ["Next.js 15", "TypeScript", "PocketBase", "Tailwind CSS", "MCP", "pdfmake"],
     images: [P("notes-1.jpg"), P("notes-2.jpg")],
     storeUrl: "https://notes.zulqurnainj.com",
@@ -225,7 +225,7 @@ const projects: Project[] = [
     name: "Dfly",
     description:
       "Flight itinerary PDF mockup tool — search live schedules, pick a flight and download a polished, clearly marked sample PDF. Includes an MCP server so AI assistants can generate samples.",
-    platform: "Web · MCP",
+    platform: "Web, MCP",
     tools: ["FastAPI", "Python", "PocketBase", "Nginx", "MCP"],
     images: [P("dfly-1.jpg")],
     storeUrl: "https://dfly.zulqurnainj.com",
@@ -236,7 +236,7 @@ const projects: Project[] = [
     name: "ZCraper",
     description:
       "Web scraping API with Cloudflare bypass, JS rendering, proxy rotation, and gRPC + REST endpoints. Built for reliability at scale.",
-    platform: "API · Backend",
+    platform: "API, Backend",
     tools: ["Python", "FastAPI", "gRPC", "Playwright", "Rotating Proxies"],
     images: [],
     category: "personal",
@@ -279,7 +279,7 @@ export function ProjectsSection() {
       {/* Professional */}
       <div className="flex flex-col gap-4">
         <p className="text-xs font-mono text-olive-400 dark:text-olive-600 uppercase tracking-widest">
-          Professional · Client Work
+          Professional, Client Work
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
           {professional.map((project) => (
@@ -291,7 +291,7 @@ export function ProjectsSection() {
       {/* Personal / SaaS */}
       <div className="flex flex-col gap-4">
         <p className="text-xs font-mono text-olive-400 dark:text-olive-600 uppercase tracking-widest">
-          Personal · SaaS · Open Source
+          Personal, SaaS, Open Source
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
           {personal.map((project) => (

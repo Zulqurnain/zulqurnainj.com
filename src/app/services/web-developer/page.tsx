@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://zulqurnainj.com/services/web-developer" },
   openGraph: {
     url: "https://zulqurnainj.com/services/web-developer",
-    title: "Expert Web Developer — Next.js · Go · Python · AI",
+    title: "Expert Web Developer — Next.js, Go, Python, AI",
     description: "Web products with private on-device AI built in. Next.js, Go, Python, TypeScript, RAG pipelines, AWS. From landing pages to complex SaaS.",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
-  twitter: { card: "summary_large_image", title: "Expert Web Developer", description: "Next.js · Go · Python · On-Device AI/RAG. Fast, scalable web products." },
+  twitter: { card: "summary_large_image", title: "Expert Web Developer", description: "Next.js, Go, Python, On-Device AI/RAG. Fast, scalable web products." },
 };
 
 const skills = [
@@ -37,12 +37,12 @@ const catColor: Record<string, string> = {
 };
 
 const projects = [
-  { label: "AI-powered K-12 math practice platform", stack: "Next.js · OpenAI · RAG · Kafka · AWS ECS", type: "EdTech SaaS" },
-  { label: "Online math contest with live leaderboards", stack: "Next.js · Node.js · PostgreSQL · AWS", type: "Web Platform" },
-  { label: "Real estate CRM with AI marketing automation", stack: "React · Node.js · TypeScript · PostgreSQL", type: "AI / CRM" },
-  { label: "Cloud ERP for Middle East SMEs", stack: "Go · Java · Python · React · Docker · Kubernetes", type: "SaaS" },
-  { label: "EdTech tutoring with live whiteboard & WebRTC", stack: "React · Next.js · WebRTC · Stripe · AWS", type: "EdTech" },
-  { label: "Islamic finance & investment platform", stack: "Django · PostgreSQL · Azure", type: "Fintech" },
+  { label: "AI-powered K-12 math practice platform", stack: "Next.js, OpenAI, RAG, Kafka, AWS ECS", type: "EdTech SaaS" },
+  { label: "Online math contest with live leaderboards", stack: "Next.js, Node.js, PostgreSQL, AWS", type: "Web Platform" },
+  { label: "Real estate CRM with AI marketing automation", stack: "React, Node.js, TypeScript, PostgreSQL", type: "AI / CRM" },
+  { label: "Cloud ERP for Middle East SMEs", stack: "Go, Java, Python, React, Docker, Kubernetes", type: "SaaS" },
+  { label: "EdTech tutoring with live whiteboard & WebRTC", stack: "React, Next.js, WebRTC, Stripe, AWS", type: "EdTech" },
+  { label: "Islamic finance & investment platform", stack: "Django, PostgreSQL, Azure", type: "Fintech" },
 ];
 
 const saasFeatures = [

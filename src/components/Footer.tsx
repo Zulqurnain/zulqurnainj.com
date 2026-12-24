@@ -119,7 +119,7 @@ export function Footer() {
       </div>
 
       <p className="text-xs text-olive-400 dark:text-olive-600">
-        Jakarta, Indonesia · Open to remote worldwide
+        Jakarta, Indonesia, Open to remote worldwide
       </p>
     </div>
   );

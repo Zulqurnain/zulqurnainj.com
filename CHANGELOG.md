@@ -2,6 +2,10 @@
 
 How versions go: a feature release raises the first number (1.0.0 to 2.0.0), a repair raises the last number (1.0.0 to 1.0.1).
 
+## 1.0.2 (2026-12-24)
+
+- No more small dots or signs between words in headings and labels; the page of tools says how many are live.
+
 ## 1.0.1 (2026-12-24)
 
 - The small coloured dots in badges and signs are gone; the words say it.

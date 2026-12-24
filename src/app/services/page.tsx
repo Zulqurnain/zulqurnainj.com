@@ -62,7 +62,7 @@ const services = [
       </svg>
     ),
     title: "Expert Mobile Developer",
-    badge: "iOS · Android · Cross-platform",
+    badge: "iOS, Android, Cross-platform",
     tagline: "Pixel-perfect apps that perform at scale.",
     href: "/services/mobile-developer",
     summary:
@@ -107,7 +107,7 @@ const services = [
       </svg>
     ),
     title: "Expert Web Developer",
-    badge: "Next.js · Go · Python · AI",
+    badge: "Next.js, Go, Python, AI",
     tagline: "Fast, scalable web products with AI built in.",
     href: "/services/web-developer",
     summary:
@@ -118,7 +118,7 @@ const services = [
         desc: "Server-side rendering, static generation, and modern React — fast, SEO-friendly, production-ready.",
       },
       {
-        title: "Backend APIs — Go · Python · Node.js",
+        title: "Backend APIs — Go, Python, Node.js",
         desc: "High-throughput REST and GraphQL APIs. Go for performance, Python for AI/ML, Node.js for rapid iteration.",
       },
       {
