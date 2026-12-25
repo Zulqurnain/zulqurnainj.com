@@ -2,7 +2,7 @@
 
 The portfolio website of Zulqurnain Haider, Senior Full Stack Developer (Gen AI): who he is, what he offers and what he has built.
 
-**Live address:** [zulqurnainj.com](https://zulqurnainj.com) · **Version:** 1.0.2 (24 December 2026)
+**Live address:** [zulqurnainj.com](https://zulqurnainj.com) · **Version:** 2.0.0 (24 December 2026)
 
 <p>
   <img src="docs/screenshots/v1/home-computer.png" alt="Home page on a computer" width="37%">
@@ -147,6 +147,7 @@ See [Setup and deploy](docs/wiki/Setup-and-Deploy.md) for the steps before a pus
 
 ## Recent changes
 
+- **2026-12-25: Version 2.0.0.** The site works like an app on the phone, also without internet, and it speaks Bahasa Indonesia. See the [release notes](docs/releases/v2.0.0.md).
 - **2026-12-24** — **Version 1.0.2.** No more small dots or signs between words in headings and labels; the page of tools says how many are live.
 - **2026-12-24** — **Version 1.0.1.** The small coloured dots in badges and signs are gone; the words say it.
 - 2026-12-24: **Version 1.0.0**, the first numbered version. New README, [changelog](CHANGELOG.md), [guide pages](docs/wiki/Home.md) and screenshots. The site itself did not change.

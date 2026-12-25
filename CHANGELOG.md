@@ -2,7 +2,7 @@
 
 How versions go: a feature release raises the first number (1.0.0 to 2.0.0), a repair raises the last number (1.0.0 to 1.0.1).
 
-## Not released yet
+## 2.0.0 (2026-12-25)
 
 **Like an app on the phone**
 

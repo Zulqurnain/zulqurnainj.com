@@ -1,6 +1,6 @@
 # zulqurnainj.com guide
 
-This is the guide to the portfolio website of Zulqurnain Haider, live at [zulqurnainj.com](https://zulqurnainj.com). The site shows who he is, what he offers and what he has built. This guide describes version 1.0.0 of 24 December 2026.
+This is the guide to the portfolio website of Zulqurnain Haider, live at [zulqurnainj.com](https://zulqurnainj.com). The site shows who he is, what he offers and what he has built. This guide describes version 2.0.0 of 25 December 2026.
 
 ![Home page on a computer](../screenshots/v1/home-computer.png)
 
