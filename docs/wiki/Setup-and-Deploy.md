@@ -56,6 +56,8 @@ A push to `master` starts a GitHub Actions job. It builds the site and puts it l
 
 To go back to an earlier version, see the [release notes](../releases/v1.0.0.md#how-to-go-back-to-this-version).
 
+**Going back from version 2 to version 1:** copy `scripts/go-back-worker.js` of version 2 to `public/sw.js` in the older version and publish it together. Version 1 has no service worker, so without this file phones and computers would keep showing the pages of version 2 from their own copy.
+
 ---
 
 [All pages](Home.md)

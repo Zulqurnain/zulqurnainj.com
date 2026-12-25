@@ -327,6 +327,31 @@ for (const [name, engine] of engines) {
       assert.ok(await page.getByText("SECOND RELEASE").isVisible());
     });
 
+    test("going back to a release without a service worker shows that release, and leaves the chat's copies alone", async (t) => {
+      const { page, go, server, kept } = await open(t);
+      await go("/services");
+      await kept("/services");
+      await page.evaluate(async () => (await caches.open("zja-page")).put("/assistant/kept", new Response("chat")));
+      const before = mkdtempSync(join(tmpdir(), "release-before-"));
+      cpSync("out", before, { recursive: true });
+      for (const file of readdirSync(before, { recursive: true })) {
+        if (!file.endsWith(".html")) continue;
+        const path = join(before, file);
+        // The old pages do not register a worker.
+        writeFileSync(path, readFileSync(path, "utf8").replaceAll("Professional, Client Work", "RELEASE BEFORE").replace(/navigator\.serviceWorker/g, "navigator.none").replaceAll("/sw.js", "/none.js"));
+      }
+      cpSync("scripts/go-back-worker.js", join(before, "sw.js"));
+      server.state.root = before;
+      await go("/on-device");
+      await page.evaluate(async () => (await navigator.serviceWorker.getRegistration("/"))?.update()).catch(() => {});
+      await until(() => page.evaluate(async () => {
+        const names = await caches.keys();
+        return names.length === 1 && names[0] === "zja-page" && !(await navigator.serviceWorker.getRegistration("/"));
+      }));
+      await go("/projects");
+      assert.ok(await page.getByText("RELEASE BEFORE").isVisible());
+    });
+
     test("video and sound stop when the page is left, also by going back", async (t) => {
       const { page, go } = await open(t);
       await go("/");

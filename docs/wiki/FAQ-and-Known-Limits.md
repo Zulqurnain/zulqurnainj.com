@@ -14,11 +14,11 @@
 
 **Where is the code of the tools on the SaaS page?** Not here. This repository holds only the portfolio site.
 
-**What will the next version be called?** The next feature release is 2.0.0. A repair of this version is 1.0.1.
+**What will the next version be called?** The next feature release is 3.0.0. A repair of this version is 2.0.1.
 
-## Known limits of version 1
+## Known limits of version 2
 
-- All text is in English. (Bahasa Indonesia comes with the next version.)
+- The small redirect page of the old notepad address is in English only.
 - Texts and projects are changed in the code. There is no editing screen.
 - There is no contact form. Visitors use the contact links.
 - The On-device AI page has an empty place for a video that is not recorded yet.
