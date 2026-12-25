@@ -4,18 +4,30 @@ import { useState, useEffect, useCallback } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
+type SliderLabels = {
+  screenshot: string;
+  enlarge: string;
+  close: string;
+  previous: string;
+  next: string;
+  goTo: string;
+};
+
 interface ImageSliderProps {
   images: string[];
   alt: string;
+  labels: SliderLabels;
 }
 
 function Lightbox({
   images,
   startIndex,
+  labels,
   onClose,
 }: {
   images: string[];
   startIndex: number;
+  labels: SliderLabels;
   onClose: () => void;
 }) {
   const [current, setCurrent] = useState(startIndex);
@@ -50,7 +62,7 @@ function Lightbox({
       <button
         onClick={onClose}
         className="absolute top-4 right-5 text-white/60 hover:text-white text-4xl leading-none z-10 transition-colors"
-        aria-label="Close"
+        aria-label={labels.close}
       >
         ×
       </button>
@@ -83,14 +95,14 @@ function Lightbox({
           <button
             onClick={(e) => { e.stopPropagation(); prev(); }}
             className="absolute left-4 top-1/2 -translate-y-1/2 size-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl flex items-center justify-center transition-colors"
-            aria-label="Previous"
+            aria-label={labels.previous}
           >
             ‹
           </button>
           <button
             onClick={(e) => { e.stopPropagation(); next(); }}
             className="absolute right-4 top-1/2 -translate-y-1/2 size-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl flex items-center justify-center transition-colors"
-            aria-label="Next"
+            aria-label={labels.next}
           >
             ›
           </button>
@@ -102,7 +114,7 @@ function Lightbox({
                 className={`h-1.5 rounded-full transition-all duration-300 ${
                   i === current ? "w-6 bg-white" : "w-1.5 bg-white/30 hover:bg-white/60"
                 }`}
-                aria-label={`Image ${i + 1}`}
+                aria-label={`${labels.goTo} ${i + 1}`}
               />
             ))}
           </div>
@@ -113,7 +125,7 @@ function Lightbox({
   );
 }
 
-export function ImageSlider({ images, alt }: ImageSliderProps) {
+export function ImageSlider({ images, alt, labels }: ImageSliderProps) {
   const [current, setCurrent] = useState(0);
   const [paused, setPaused] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
@@ -141,7 +153,7 @@ export function ImageSlider({ images, alt }: ImageSliderProps) {
           <motion.img
             key={current}
             src={images[current]}
-            alt={`${alt} — screenshot ${current + 1}`}
+            alt={`${alt} — ${labels.screenshot} ${current + 1}`}
             className="absolute inset-0 w-full h-full object-contain cursor-zoom-in"
             initial={{ x: 40, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
@@ -158,7 +170,7 @@ export function ImageSlider({ images, alt }: ImageSliderProps) {
         {/* Zoom hint */}
         <div className="absolute top-2 right-2 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none">
           <span className="text-[10px] bg-black/60 text-white/80 px-1.5 py-0.5 rounded">
-            click to enlarge
+            {labels.enlarge}
           </span>
         </div>
 
@@ -167,14 +179,14 @@ export function ImageSlider({ images, alt }: ImageSliderProps) {
             <button
               onClick={(e) => { e.preventDefault(); e.stopPropagation(); prev(); }}
               className="absolute left-2 top-1/2 -translate-y-1/2 size-7 rounded-full bg-black/50 text-white text-lg leading-none flex items-center justify-center opacity-0 group-hover:opacity-100 hover:bg-black/70 transition-all z-10"
-              aria-label="Previous image"
+              aria-label={labels.previous}
             >
               ‹
             </button>
             <button
               onClick={(e) => { e.preventDefault(); e.stopPropagation(); next(); }}
               className="absolute right-2 top-1/2 -translate-y-1/2 size-7 rounded-full bg-black/50 text-white text-lg leading-none flex items-center justify-center opacity-0 group-hover:opacity-100 hover:bg-black/70 transition-all z-10"
-              aria-label="Next image"
+              aria-label={labels.next}
             >
               ›
             </button>
@@ -186,7 +198,7 @@ export function ImageSlider({ images, alt }: ImageSliderProps) {
                   className={`h-1.5 rounded-full transition-all duration-300 ${
                     i === current ? "w-4 bg-white" : "w-1.5 bg-white/50 hover:bg-white/80"
                   }`}
-                  aria-label={`Go to image ${i + 1}`}
+                  aria-label={`${labels.goTo} ${i + 1}`}
                 />
               ))}
             </div>
@@ -199,6 +211,7 @@ export function ImageSlider({ images, alt }: ImageSliderProps) {
           <Lightbox
             images={images}
             startIndex={current}
+            labels={labels}
             onClose={() => setLightboxOpen(false)}
           />
         )}

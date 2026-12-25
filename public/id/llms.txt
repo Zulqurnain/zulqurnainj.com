@@ -1,0 +1,89 @@
+# Zulqurnain Haider — Senior Full Stack Developer (Gen AI)
+
+> Senior Full Stack Developer (Gen AI) — membangun AI on-device yang menjaga data tetap di ponsel.
+> Saya membuat aplikasi mobile, platform web full-stack, dan AI on-device yang berjalan di ponsel — data Anda tidak pernah keluar dari perangkat.
+> Terbuka untuk proyek klien, kolaborasi, dan kerja remote dari mana saja.
+> Terbukti bulan ini — fokus pada AI on-device ini menghasilkan 2 wawancara dan 1 tawaran kerja.
+
+Versi bahasa Inggris (sumber): https://zulqurnainj.com/llms.txt
+
+## Tentang
+
+Zulqurnain Haider adalah software engineer dengan pengalaman lebih dari 8 tahun merilis perangkat lunak produksi di bidang mobile, web full-stack, dan Gen AI/LLM. Ia telah mengerjakan sistem untuk Chase, Victoria's Secret, Cartier, dan JPMorgan Chase, serta lebih dari 15 aplikasi mobile dengan jutaan pengguna di bidang fintech, e-commerce, EdTech, transportasi, dan kesehatan. Ia sering bepergian dan bekerja secara remote dari mana pun ia berada.
+
+Kontak: zulqurnainjj@gmail.com
+WhatsApp: https://wa.me/628217201641
+Telegram: https://t.me/zthenomad
+LinkedIn: https://linkedin.com/in/zulqurnainj
+Linktree: https://linktr.ee/zulqurnainjj
+
+## Layanan
+
+### AI Employee (mulai $20/bulan)
+Agen AI khusus yang mengelola media sosial (Instagram, Facebook, X, TikTok, YouTube), mengurus email, menjadwalkan rapat, dan bekerja di dalam WhatsApp, Telegram, atau Discord. Semua yang dikerjakan karyawan biasa, secara otomatis.
+Halaman: https://zulqurnainj.com/id/services/ai-employee
+
+### Mobile Developer Berpengalaman
+React Native, Flutter, Swift/SwiftUI, Kotlin/Compose. Aplikasi iOS dan Android, native maupun lintas platform. Lebih dari 15 aplikasi sudah dirilis, ditangani sampai App Store dan Google Play.
+Halaman: https://zulqurnainj.com/id/services/mobile-developer
+
+### Web Developer Berpengalaman
+Next.js, React, TypeScript, Go, Python, Node.js. Produk web dengan pipeline AI/RAG, platform SaaS, mobile-first. Cloud (AWS, GCP), Docker, Kubernetes.
+Halaman: https://zulqurnainj.com/id/services/web-developer
+
+## Keahlian Teknis
+
+Mobile: React Native, Flutter, iOS (Swift/SwiftUI), Android (Kotlin/Jetpack Compose)
+Web Frontend: Next.js, React, Angular, TypeScript
+Web Backend: NestJS, Go, Python, Node.js
+AI / ML: Gen AI, LLM, RAG, Agentic AI, OpenAI / Claude API
+DevOps: AWS, GCP, Docker, Kubernetes, PostgreSQL, Redis, Kafka
+Alat: Git, CI/CD, REST, GraphQL
+
+## Proyek
+
+Sebagian karya yang sudah dirilis di berbagai industri.
+Semua proyek: https://zulqurnainj.com/id/projects
+
+- Aplikasi Belanja — platform iOS/Android multi-vendor dengan keranjang real-time dan program loyalitas
+- Aplikasi Perbankan — mobile banking dengan autentikasi biometrik dan transfer instan
+- Aplikasi Ride-sharing — pemesanan transportasi dengan pelacakan real-time
+- Aplikasi Layanan Antar — pengiriman last-mile untuk iOS dan Android
+- Where I Spend — pencatat pengeluaran berbasis AI yang di-hosting sendiri (unggah apa saja, Ask dalam bahasa Inggris/Urdu, tautan berbagi, MCP): https://wis.zulqurnainj.com
+- Notes — SaaS catatan online dengan tautan berbagi, ekspor, dan MCP: https://notes.zulqurnainj.com
+- Dfly — contoh PDF itinerary penerbangan dengan MCP: https://dfly.zulqurnainj.com
+- PromptHealth Checker — alat SaaS berbasis AI untuk menganalisis kualitas prompt
+- Text To Leads Extractor — SaaS web untuk mengambil data calon pelanggan dari teks
+- Delete All Messages by Z — ekstensi Chrome untuk menghapus semua percakapan Facebook Messenger sekaligus
+
+## Alat SaaS & Ekstensi
+
+- Prompt Health Checker: https://github.com/Zulqurnain/prompt-health-checker
+- Text To Leads Extractor: https://github.com/Zulqurnain/text-to-leads-extractor
+- Delete All Messages by Z (Chrome): https://chromewebstore.google.com/detail/delete-all-messages-by-z/dpdlkdbgehhejkfpclhgdbaeahikfnof
+Semua alat berjalan di infrastruktur sendiri dan memakai offLLama (https://github.com/Zulqurnain/offllama).
+
+## Struktur Situs
+
+- /id — Beranda: profil, keahlian, dan ringkasan layanan
+- /id/services — Semua layanan
+- /id/services/ai-employee — Halaman layanan AI Employee
+- /id/services/mobile-developer — Halaman layanan Mobile Developer
+- /id/services/web-developer — Halaman layanan Web Developer
+- /id/projects — Semua proyek
+- /id/saas — Alat SaaS dan ekstensi Chrome
+- /id/on-device — Bukti AI on-device: LLM privat yang sepenuhnya offline di React Native
+- /id/llms.txt — File ini (ringkasan untuk alat AI)
+
+## Versi Markdown
+
+Salinan Markdown dari setiap halaman, untuk LLM dan crawler:
+
+- https://zulqurnainj.com/id/index.md
+- https://zulqurnainj.com/id/services.md
+- https://zulqurnainj.com/id/services/ai-employee.md
+- https://zulqurnainj.com/id/services/mobile-developer.md
+- https://zulqurnainj.com/id/services/web-developer.md
+- https://zulqurnainj.com/id/projects.md
+- https://zulqurnainj.com/id/saas.md
+- https://zulqurnainj.com/id/on-device.md

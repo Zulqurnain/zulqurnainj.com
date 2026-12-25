@@ -2,6 +2,30 @@
 
 How versions go: a feature release raises the first number (1.0.0 to 2.0.0), a repair raises the last number (1.0.0 to 1.0.1).
 
+## Not released yet
+
+**Like an app on the phone**
+
+- A bar at the top of every page, which stays in view: back, language, and light or dark.
+- The back button is on every page except the home page. It goes to the page you came from, or one level up, and never leaves the site.
+- Saved to the Home Screen of an iPhone, the site opens without the bar of the browser.
+- Pages you opened before open at once, also without internet. For other pages there is a clear offline page.
+- A new release replaces the kept pages completely. Old and new parts are never mixed.
+- The button for light or dark colours is now on every page, also on the service pages, and dark pages no longer start with a white flash.
+- All text has more contrast, so it is easier to read.
+- An address that does not exist now shows a page with a way back.
+- Video and sound stop when you leave a page.
+
+**Bahasa Indonesia**
+
+- Every page also exists in Indonesian, under `/id`. The English addresses did not change.
+- Choose English or Bahasa Indonesia at the top of every page. Your browser remembers it. On a first visit the site follows the language of your browser.
+- Search engines find both languages. The Markdown copies and `llms.txt` have Indonesian versions too.
+
+**For developers**
+
+- `npm test` checks the finished site, also in a real browser.
+
 ## 1.0.2 (2026-12-24)
 
 - No more small dots or signs between words in headings and labels; the page of tools says how many are live.

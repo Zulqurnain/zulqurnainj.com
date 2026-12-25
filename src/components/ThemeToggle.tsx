@@ -2,25 +2,28 @@
 
 // Both icons are always in the DOM; CSS shows/hides based on .dark on <html>.
 // This avoids any React hydration mismatch between SSR (always light) and client.
-export function ThemeToggle() {
+export function ThemeToggle({ label }: { label: string }) {
   const toggle = () => {
-    const isDark = document.documentElement.classList.toggle("dark");
+    const isDark = !document.documentElement.classList.contains("dark");
     try {
       localStorage.setItem("theme", isDark ? "dark" : "light");
     } catch {}
+    // The script in <head> sets the colours, see src/lib/boot.ts.
+    window.dispatchEvent(new CustomEvent("themechange", { detail: isDark }));
   };
 
   return (
     <button
+      type="button"
       onClick={toggle}
-      aria-label="Toggle theme"
-      className="cursor-pointer bg-transparent border-none px-2 py-1 -mx-2 -my-1 transition-all text-olive-500 hover:text-olive-800 dark:text-olive-400 dark:hover:text-olive-100 flex items-center ml-auto"
+      aria-label={label}
+      className="cursor-pointer bg-transparent border-none size-11 -mr-3 shrink-0 transition-all text-olive-600 hover:text-olive-800 dark:text-olive-400 dark:hover:text-olive-100 flex items-center justify-center"
     >
       {/* Moon — visible in light mode */}
       <svg
         viewBox="0 0 16 16"
         fill="currentColor"
-        className="size-4 dark:hidden"
+        className="size-5 dark:hidden"
         aria-hidden="true"
       >
         <path d="M6 2a6 6 0 0 0 0 12 6 6 0 0 0 4.33-1.86A4.5 4.5 0 0 1 6 7.5 4.5 4.5 0 0 1 9.67 3.1 6 6 0 0 0 6 2Z" />
@@ -30,7 +33,7 @@ export function ThemeToggle() {
       <svg
         viewBox="0 0 16 16"
         fill="currentColor"
-        className="size-4 hidden dark:block"
+        className="size-5 hidden dark:block"
         aria-hidden="true"
       >
         <circle cx="8" cy="8" r="3" />

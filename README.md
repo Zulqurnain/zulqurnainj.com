@@ -80,6 +80,7 @@ Built with Next.js (static export), React 19 and Tailwind CSS v4. GitHub Actions
 | `/projects` | Client project gallery |
 | `/saas` | SaaS tools and a Chrome extension |
 | `/on-device` | On-device LLM inference proof page |
+| `/id`, `/id/services`, ... | The same pages in Indonesian |
 | `/notepad` | Redirects to the Notes app (notes.zulqurnainj.com) |
 
 ---
@@ -119,6 +120,7 @@ cd zulqurnainj.com
 npm install
 npm run dev        # http://localhost:3000
 npm run build      # static export to out/
+npm test           # checks out/, also in a browser
 ```
 
 ## Deployment

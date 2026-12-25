@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { translator, type Locale } from "@/i18n";
+import { common } from "@/i18n/id/common";
 
 // Latest CV on Google Drive (owner replaces the file in place, so this link is stable).
 const CV_URL =
@@ -9,7 +11,8 @@ const CV_URL =
 const linkCls =
   "hover:text-olive-800 dark:hover:text-olive-100 transition-colors cursor-pointer";
 
-export function Footer() {
+export function Footer({ locale }: { locale: Locale }) {
+  const t = translator(locale, common);
   const [copied, setCopied] = useState(false);
 
   const copyDiscord = async () => {
@@ -34,15 +37,15 @@ export function Footer() {
         rel="noopener noreferrer"
         className="text-xs font-medium px-4 py-1.5 rounded-full bg-olive-800 text-olive-100 dark:bg-olive-100 dark:text-olive-900 hover:opacity-90 transition-opacity"
       >
-        Download CV
+        {t("Download CV")}
       </a>
 
-      <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-olive-500 dark:text-olive-400">
+      <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-olive-600 dark:text-olive-400">
         <a href="mailto:zulqurnainjj@gmail.com" className={linkCls}>
           Email
         </a>
         <a href="tel:+628217201641" className={linkCls}>
-          Call
+          {t("Call")}
         </a>
         <a
           href="https://wa.me/628217201641"
@@ -63,10 +66,10 @@ export function Footer() {
         <button
           type="button"
           onClick={copyDiscord}
-          title="Copy Discord handle: zulqurnainjutt"
+          title={`${t("Copy Discord handle")}: zulqurnainjutt`}
           className={linkCls}
         >
-          {copied ? "Copied!" : "Discord"}
+          {copied ? t("Copied!") : "Discord"}
         </button>
         <a
           href="https://linkedin.com/in/zulqurnainj"
@@ -118,8 +121,8 @@ export function Footer() {
         </a>
       </div>
 
-      <p className="text-xs text-olive-400 dark:text-olive-600">
-        Jakarta, Indonesia, Open to remote worldwide
+      <p className="text-xs text-olive-600 dark:text-olive-400">
+        {t("Jakarta, Indonesia, Open to remote worldwide")}
       </p>
     </div>
   );

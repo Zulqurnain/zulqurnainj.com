@@ -85,3 +85,7 @@ Plain-Markdown copies of each page, for LLMs and crawlers:
 - https://zulqurnainj.com/projects.md
 - https://zulqurnainj.com/saas.md
 - https://zulqurnainj.com/on-device.md
+
+## Bahasa Indonesia
+
+Every page also exists in Indonesian under /id (for example https://zulqurnainj.com/id/services), and so does this file: https://zulqurnainj.com/id/llms.txt

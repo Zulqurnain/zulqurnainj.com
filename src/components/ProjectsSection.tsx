@@ -1,4 +1,6 @@
 import { ImageSlider } from "@/components/ImageSlider";
+import { translator, type Locale, type Translate } from "@/i18n";
+import { projects as indonesian } from "@/i18n/id/projects";
 
 type Project = {
   name: string;
@@ -266,36 +268,37 @@ const platformColor = (p: string) => {
   return "bg-olive-200 text-olive-700 dark:bg-olive-800/40 dark:text-olive-300";
 };
 
-export function ProjectsSection() {
+export function ProjectsSection({ locale }: { locale: Locale }) {
+  const t = translator(locale, indonesian);
   const professional = projects.filter((p) => p.category === "professional");
   const personal = projects.filter((p) => p.category === "personal");
 
   return (
     <div className="flex flex-col gap-10 w-full">
-      <h2 className="font-semibold text-sm text-olive-500 dark:text-olive-400 uppercase tracking-wider">
-        Projects
+      <h2 className="font-semibold text-sm text-olive-600 dark:text-olive-400 uppercase tracking-wider">
+        {t("Projects")}
       </h2>
 
       {/* Professional */}
       <div className="flex flex-col gap-4">
-        <p className="text-xs font-mono text-olive-400 dark:text-olive-600 uppercase tracking-widest">
-          Professional, Client Work
+        <p className="text-xs font-mono text-olive-600 dark:text-olive-400 uppercase tracking-widest">
+          {t("Professional, Client Work")}
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
           {professional.map((project) => (
-            <ProjectCard key={project.name} project={project} />
+            <ProjectCard key={project.name} project={project} t={t} />
           ))}
         </div>
       </div>
 
       {/* Personal / SaaS */}
       <div className="flex flex-col gap-4">
-        <p className="text-xs font-mono text-olive-400 dark:text-olive-600 uppercase tracking-widest">
-          Personal, SaaS, Open Source
+        <p className="text-xs font-mono text-olive-600 dark:text-olive-400 uppercase tracking-widest">
+          {t("Personal, SaaS, Open Source")}
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
           {personal.map((project) => (
-            <ProjectCard key={project.name} project={project} />
+            <ProjectCard key={project.name} project={project} t={t} />
           ))}
         </div>
       </div>
@@ -303,11 +306,22 @@ export function ProjectsSection() {
   );
 }
 
-function ProjectCard({ project }: { project: Project }) {
+function ProjectCard({ project, t }: { project: Project; t: Translate }) {
   return (
     <div className="card-3d flex flex-col rounded-xl overflow-hidden border border-olive-200 dark:border-olive-800 bg-white dark:bg-olive-950 hover:border-olive-400 dark:hover:border-olive-600 transition-colors duration-200">
       {/* Image slider */}
-      <ImageSlider images={project.images} alt={project.name} />
+      <ImageSlider
+        images={project.images}
+        alt={project.name}
+        labels={{
+          screenshot: t("screenshot"),
+          enlarge: t("click to enlarge"),
+          close: t("Close"),
+          previous: t("Previous image"),
+          next: t("Next image"),
+          goTo: t("Go to image"),
+        }}
+      />
 
       {/* Info */}
       <div className="flex flex-col gap-2 p-3 grow">
@@ -316,12 +330,12 @@ function ProjectCard({ project }: { project: Project }) {
             {project.name}
           </span>
           <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium shrink-0 ${platformColor(project.platform)}`}>
-            {project.platform}
+            {t(project.platform)}
           </span>
         </div>
 
         <p className="text-xs text-olive-600 dark:text-olive-400 leading-relaxed line-clamp-2 grow">
-          {project.description}
+          {t(project.description)}
         </p>
 
         <div className="flex flex-wrap gap-1 mt-0.5">
@@ -334,7 +348,7 @@ function ProjectCard({ project }: { project: Project }) {
             </span>
           ))}
           {project.tools.length > 5 && (
-            <span className="text-[10px] text-olive-400 dark:text-olive-500 px-1 py-0.5">
+            <span className="text-[10px] text-olive-600 dark:text-olive-400 px-1 py-0.5">
               +{project.tools.length - 5}
             </span>
           )}
@@ -348,7 +362,7 @@ function ProjectCard({ project }: { project: Project }) {
             rel="noopener noreferrer"
             className="mt-2 inline-flex items-center justify-center gap-1.5 w-full text-xs font-semibold px-3 py-2 rounded-lg bg-olive-800 dark:bg-olive-100 text-olive-100 dark:text-olive-900 hover:bg-olive-700 dark:hover:bg-olive-200 transition-colors"
           >
-            {project.storeLabel ?? "Open Project"}
+            {t(project.storeLabel ?? "Open Project")}
             <svg className="size-3" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
             </svg>

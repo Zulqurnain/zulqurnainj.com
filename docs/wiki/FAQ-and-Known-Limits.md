@@ -18,7 +18,7 @@
 
 ## Known limits of version 1
 
-- All text is in English.
+- All text is in English. (Bahasa Indonesia comes with the next version.)
 - Texts and projects are changed in the code. There is no editing screen.
 - There is no contact form. Visitors use the contact links.
 - The On-device AI page has an empty place for a video that is not recorded yet.

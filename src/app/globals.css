@@ -30,6 +30,26 @@
 
 html {
   overflow-y: scroll;
+  background-color: var(--color-olive-100);
+}
+
+html.dark,
+.dark body {
+  background-color: var(--color-olive-900);
+}
+
+.dark body {
+  color: var(--color-olive-100);
+}
+
+/* The page for unknown addresses holds both languages, see app/global-not-found.tsx */
+.only-id,
+html[lang="id"] .only-en {
+  display: none;
+}
+
+html[lang="id"] .only-id {
+  display: block;
 }
 
 body {

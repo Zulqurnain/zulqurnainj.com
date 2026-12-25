@@ -80,7 +80,7 @@ const categoryColor = (cat: string) => {
 export function WorkSection() {
   return (
     <div className="flex flex-col gap-4 w-full">
-      <p className="text-olive-400 dark:text-olive-600 text-sm uppercase font-mono">
+      <p className="text-olive-600 dark:text-olive-400 text-sm uppercase font-mono">
         Tech Stack
       </p>
       <div className="flex flex-col gap-3 w-full">

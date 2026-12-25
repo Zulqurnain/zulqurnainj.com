@@ -17,17 +17,18 @@ Open `http://localhost:3000`. No settings or keys are needed. The AI assistant b
 
 | What | Where |
 |------|-------|
-| Text and skills on the home page | `src/app/page.tsx` |
-| Services page | `src/app/services/page.tsx` |
-| Full page of one service | `src/app/services/<name>/page.tsx` |
+| Text and skills on the home page | `src/views/HomeView.tsx` |
+| Services page | `src/views/ServicesView.tsx` and `src/components/ServicesList.tsx` |
+| Full page of one service | `src/views/<Name>View.tsx` |
 | Projects | `src/components/ProjectsSection.tsx` |
 | Project pictures | `public/images/projects/` |
-| SaaS tools | `src/components/SaasToolsGrid.tsx` and `src/app/saas/page.tsx` |
+| SaaS tools | `src/components/SaasToolsGrid.tsx` and `src/views/SaasView.tsx` |
 | Menu and contact links | `src/components/Header.tsx` and `src/components/Footer.tsx` |
-| Summary and copies for AI tools | `public/llms.txt` and the `index.md` files in `public/` |
+| Indonesian text | `src/i18n/id/` (the English text is the key; a missing text stays English) |
+| Summary and copies for AI tools | `public/llms.txt` and the `index.md` files in `public/`, and the same files in `public/id/` |
 | List of pages for search engines | `src/app/sitemap.ts` |
 
-After a change to a page, change its Markdown copy too.
+After a change to an English text, change its Indonesian text and both Markdown copies too. `npm test` names every text without a translation.
 
 ## Check it
 
@@ -35,9 +36,12 @@ After a change to a page, change its Markdown copy too.
 npm run lint
 npx tsc --noEmit
 npm run build
+npm test           # after the build
 ```
 
-The finished site is in the folder `out/`. GitHub runs the same three checks for every pull request.
+The tests open the site in a browser. Get the browsers once with `npx playwright install chromium webkit`. WebKit, the engine of the iPhone, is used when it is installed.
+
+The finished site is in the folder `out/`. GitHub runs the first three checks for every pull request.
 
 ## Publish it
 

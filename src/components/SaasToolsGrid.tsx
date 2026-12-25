@@ -2,6 +2,8 @@
 
 import type React from "react";
 import { motion, type Variants } from "framer-motion";
+import { translator, type Locale, type Translate } from "@/i18n";
+import { saas } from "@/i18n/id/saas";
 
 type Tool = {
   id: string;
@@ -106,8 +108,8 @@ const tools: Tool[] = [
 ];
 
 const badgeStyles: Record<Tool["badge"], string> = {
-  Live: "bg-emerald-500 text-white",
-  Beta: "bg-blue-500 text-white",
+  Live: "bg-emerald-700 text-white",
+  Beta: "bg-blue-600 text-white",
   "Coming Soon": "bg-stone-200 text-stone-600 dark:bg-olive-800 dark:text-olive-300",
 };
 
@@ -121,7 +123,7 @@ const cardVariants: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.25, 0.1, 0.25, 1] as [number, number, number, number] } },
 };
 
-function ToolCard({ tool }: { tool: Tool }) {
+function ToolCard({ tool, t }: { tool: Tool; t: Translate }) {
   const isLive = tool.badge === "Live";
 
   const card = (
@@ -138,9 +140,10 @@ function ToolCard({ tool }: { tool: Tool }) {
     >
       {/* Preview image */}
       <div className="relative h-[165px] shrink-0 overflow-hidden bg-stone-100 dark:bg-olive-800">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={tool.image}
-          alt={`${tool.name} preview`}
+          alt={`${tool.name} — ${t("preview")}`}
           className={[
             "w-full h-full object-cover transition-transform duration-500",
             "group-hover:scale-105",
@@ -151,7 +154,7 @@ function ToolCard({ tool }: { tool: Tool }) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
         {/* Badge */}
         <span className={`absolute top-2.5 right-2.5 text-[10px] font-bold px-2 py-0.5 rounded-full ${badgeStyles[tool.badge]}`}>
-          {tool.badge}
+          {t(tool.badge)}
         </span>
       </div>
 
@@ -165,16 +168,16 @@ function ToolCard({ tool }: { tool: Tool }) {
             {tool.name}
           </h3>
         </div>
-        <p className="text-[11px] font-medium text-amber-600 dark:text-amber-500 uppercase tracking-wider font-mono">
-          {tool.tagline}
+        <p className="text-[11px] font-medium text-amber-700 dark:text-amber-500 uppercase tracking-wider font-mono">
+          {t(tool.tagline)}
         </p>
         <div className="mt-auto">
           {isLive ? (
             <span className="flex items-center gap-1.5 text-xs font-semibold text-amber-700 dark:text-amber-400 group-hover:gap-2.5 transition-all duration-150">
-              Open Tool <ArrowIcon />
+              {t("Open Tool")} <ArrowIcon />
             </span>
           ) : (
-            <span className="text-[10px] text-stone-400 dark:text-olive-600 italic">Coming soon</span>
+            <span className="text-[10px] text-stone-400 dark:text-olive-400 italic">{t("Coming Soon")}</span>
           )}
         </div>
       </div>
@@ -196,7 +199,8 @@ function ToolCard({ tool }: { tool: Tool }) {
   return card;
 }
 
-export function SaasToolsGrid() {
+export function SaasToolsGrid({ locale }: { locale: Locale }) {
+  const t = translator(locale, saas);
   return (
     <motion.div
       variants={containerVariants}
@@ -206,7 +210,7 @@ export function SaasToolsGrid() {
       className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
     >
       {tools.map((tool) => (
-        <ToolCard key={tool.id} tool={tool} />
+        <ToolCard key={tool.id} tool={tool} t={t} />
       ))}
     </motion.div>
   );

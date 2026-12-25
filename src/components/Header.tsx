@@ -1,7 +1,5 @@
-"use client";
-
-import { usePathname } from "next/navigation";
-import { ThemeToggle } from "./ThemeToggle";
+import { localPath, translator, type Locale } from "@/i18n";
+import { common } from "@/i18n/id/common";
 
 type NavItem = {
   label: string;
@@ -20,8 +18,8 @@ const navItems: NavItem[] = [
   { label: "llms.txt", href: "/llms.txt", external: true },
 ];
 
-export function Header() {
-  const pathname = usePathname();
+export function Header({ locale, path }: { locale: Locale; path: string }) {
+  const t = translator(locale, common);
 
   return (
     <div className="flex flex-col gap-2.5 items-start w-full">
@@ -40,11 +38,11 @@ export function Header() {
           <h1 className="font-semibold text-olive-800 dark:text-olive-100 text-xl leading-tight">
             Zulqurnain Haider
           </h1>
-          <p className="text-sm text-olive-500 dark:text-olive-400 font-serif italic leading-snug">
-            Senior Full Stack Developer (Gen AI) — shipping on-device AI that keeps data on the phone.
+          <p className="text-sm text-olive-600 dark:text-olive-400 font-serif italic leading-snug">
+            {t("Senior Full Stack Developer (Gen AI) — shipping on-device AI that keeps data on the phone.")}
           </p>
-          <p className="text-xs text-olive-400 dark:text-olive-600 mt-0.5">
-            Jakarta, Indonesia, Open to remote worldwide
+          <p className="text-xs text-olive-600 dark:text-olive-400 mt-0.5">
+            {t("Jakarta, Indonesia, Open to remote worldwide")}
           </p>
         </div>
       </div>
@@ -52,23 +50,23 @@ export function Header() {
       {/* Nav */}
       <nav className="flex flex-wrap gap-x-4 gap-y-1.5 items-center w-full">
         {navItems.map(({ label, href, external }) => {
-          const isActive = !external && pathname === href;
+          const isActive = path === href;
           return (
             <a
               key={label}
-              href={href}
+              href={href.startsWith("/") ? localPath(locale, href) : href}
+              aria-current={isActive ? "page" : undefined}
               {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className={
                 isActive
                   ? "font-semibold text-sm text-olive-800 dark:text-olive-100"
-                  : "font-medium text-sm text-olive-500 dark:text-olive-400 hover:text-olive-800 dark:hover:text-olive-100 transition-all"
+                  : "font-medium text-sm text-olive-600 dark:text-olive-400 hover:text-olive-800 dark:hover:text-olive-100 transition-all"
               }
             >
-              {label}
+              {t(label)}
             </a>
           );
         })}
-        <ThemeToggle />
       </nav>
     </div>
   );
