@@ -147,6 +147,7 @@ See [Setup and deploy](docs/wiki/Setup-and-Deploy.md) for the steps before a pus
 
 ## Recent changes
 
+- 2026-12-26: Publishing uses plain rsync and ssh instead of outside actions, and the remaining actions are fixed to exact versions. The site itself did not change.
 - **2026-12-25: Version 2.0.0.** The site works like an app on the phone, also without internet, and it speaks Bahasa Indonesia. See the [release notes](docs/releases/v2.0.0.md).
 - **2026-12-24** — **Version 1.0.2.** No more small dots or signs between words in headings and labels; the page of tools says how many are live.
 - **2026-12-24** — **Version 1.0.1.** The small coloured dots in badges and signs are gone; the words say it.

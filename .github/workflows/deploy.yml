@@ -4,15 +4,22 @@ on:
   push:
     branches: [master]
 
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '24'
           cache: 'npm'
@@ -20,30 +27,37 @@ jobs:
       - run: npm ci
       - run: npm run build
 
-      - name: Rsync out/ to VPS
-        uses: burnett01/rsync-deployments@7.0.1
-        with:
-          switches: -avz --delete
-          path: out/
-          remote_path: /var/www/zulqurnainj.com/out/
-          remote_host: ${{ secrets.VPS_HOST }}
-          remote_user: ${{ secrets.VPS_USER }}
-          remote_key: ${{ secrets.VPS_SSH_KEY }}
+      # Plain rsync and ssh: no outside action ever sees the deploy key.
+      - name: Set up the connection
+        env:
+          DEPLOY_KEY: ${{ secrets.VPS_SSH_KEY }}
+          KNOWN_HOST: ${{ secrets.VPS_KNOWN_HOST }}
+        run: |
+          test -n "$KNOWN_HOST"
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          (umask 077; printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key)
+          printf '%s\n' "$KNOWN_HOST" > ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<'CONF'
+          Host *
+            IdentityFile ~/.ssh/deploy_key
+            IdentitiesOnly yes
+            BatchMode yes
+            StrictHostKeyChecking yes
+            HostKeyAlias site
+            HostKeyAlgorithms ssh-ed25519
+            ConnectTimeout 20
+          CONF
+          chmod 600 ~/.ssh/config
 
-      - name: Sync nginx site config to VPS
-        uses: burnett01/rsync-deployments@7.0.1
-        with:
-          switches: -avz
-          path: nginx/zulqurnainj.com.conf
-          remote_path: /etc/nginx/sites-enabled/zulqurnainj.com
-          remote_host: ${{ secrets.VPS_HOST }}
-          remote_user: ${{ secrets.VPS_USER }}
-          remote_key: ${{ secrets.VPS_SSH_KEY }}
+      - name: Deploy
+        env:
+          HOST: ${{ secrets.VPS_HOST }}
+          LOGIN: ${{ secrets.VPS_USER }}
+        run: |
+          rsync -az --delete --stats out/ "$LOGIN@$HOST:/var/www/zulqurnainj.com/out/"
+          rsync -az nginx/zulqurnainj.com.conf "$LOGIN@$HOST:/etc/nginx/sites-enabled/zulqurnainj.com"
+          ssh "$LOGIN@$HOST" 'nginx -t && nginx -s reload && echo "Deployed at $(date)"'
 
-      - name: Test and reload nginx
-        uses: appleboy/ssh-action@v1.0.3
-        with:
-          host: ${{ secrets.VPS_HOST }}
-          username: ${{ secrets.VPS_USER }}
-          key: ${{ secrets.VPS_SSH_KEY }}
-          script: nginx -t && nginx -s reload && echo "Deployed at $(date)"
+      - name: Remove the key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
