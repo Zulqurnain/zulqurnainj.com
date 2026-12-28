@@ -6,7 +6,7 @@ This is a runnable React Native demo: pick a small GGUF model, load it once, the
 
 **Contact:** zulqurnainjj@gmail.com | [LinkedIn](https://linkedin.com/in/zulqurnainj) | Code: https://github.com/Zulqurnain/on-device-llm-rn
 
-## Proof copy
+## In short
 
 I ship mobile AI that actually runs on-device: a React Native demo powered by llama.rn/llama.cpp with Q4_K_M quant, on-screen latency, and zero network egress at inference — airplane mode on, it still answers.
 
@@ -24,10 +24,6 @@ I'm looking for senior AI + mobile roles where data privacy matters, and I can p
 | Offline / airplane mode | ✓ | works after first download |
 
 Representative figures from the live demo on a mid-tier Android device with GPU offload (1.5B Q4_K_M). Actual numbers vary by SoC, model size and quant. Run the repo on your own hardware to benchmark.
-
-## The proof: offline, on camera
-
-A 45-second proof: ask the app a question, turn on airplane mode, and it still answers — with the live latency line (cold-start ms, first-token ms, tok/s) on screen. (Video walkthrough coming soon.)
 
 ## How it works (the 60-second version)
 

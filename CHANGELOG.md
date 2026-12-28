@@ -2,6 +2,10 @@
 
 How versions go: a feature release raises the first number (1.0.0 to 2.0.0), a repair raises the last number (1.0.0 to 1.0.1).
 
+## 2.0.1 (2026-12-29)
+
+- The page about on-device AI shows only what is meant for visitors: a place for a video that was not there and notes about how to use the text are gone.
+
 ## 2.0.0 (2026-12-25)
 
 **Like an app on the phone**

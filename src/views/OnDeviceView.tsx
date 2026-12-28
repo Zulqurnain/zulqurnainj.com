@@ -3,7 +3,6 @@ import { translator, type Locale, type Translate } from "@/i18n";
 import { onDevice } from "@/i18n/id/onDevice";
 import { pageMetadata } from "@/lib/pageMetadata";
 import { TopBar } from "@/components/TopBar";
-import { Rich } from "@/i18n/Rich";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Divider } from "@/components/Divider";
@@ -71,10 +70,7 @@ const WHY = [
 function StripSection({ t }: { t: Translate }) {
   return (
     <section className="animate-in animate-delay-2 flex flex-col gap-3 w-full">
-      <span className="inline-flex w-fit items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300">
-        {t("Portable Proof Strip")}
-      </span>
-      <h3 className="font-semibold text-xl text-olive-800 dark:text-olive-100">{t("Proof copy")}</h3>
+      <h3 className="font-semibold text-xl text-olive-800 dark:text-olive-100">{t("In short")}</h3>
       <div className="flex flex-col gap-3 rounded-2xl border border-olive-300/60 dark:border-olive-700/60 bg-white/60 dark:bg-olive-800/40 p-5">
         <p className="text-sm text-olive-800 dark:text-olive-100 leading-relaxed whitespace-pre-line">{t(STRIP)}</p>
         <div className="flex flex-wrap gap-2 text-xs">
@@ -84,9 +80,6 @@ function StripSection({ t }: { t: Translate }) {
           <span className="text-olive-700 dark:text-olive-200">zulqurnainj.com/on-device</span>
           <span className="text-olive-700 dark:text-olive-200">linkedin.com/in/zulqurnainj</span>
         </div>
-        <p className="text-xs text-olive-600 dark:text-olive-400">
-          {t("Reuse this section verbatim across recruiter replies, HN comments, and email/RM signature blocks. Do not change claims per surface.")}
-        </p>
       </div>
     </section>
   );
@@ -139,49 +132,6 @@ export function OnDeviceView({ locale }: { locale: Locale }) {
           </section>
 
           <div className="animate-in animate-delay-3 w-full max-w-xl">
-            <Divider />
-          </div>
-
-          {/* The proof — Loom slot */}
-          <section className="animate-in animate-delay-3 flex flex-col gap-3 w-full">
-            <h3 className="font-semibold text-xl text-olive-800 dark:text-olive-100">{t("The proof: offline, on camera")}</h3>
-            <p className="text-olive-600 dark:text-olive-300 max-w-2xl leading-relaxed">
-              {t("A 45-second proof: ask the app a question, turn on airplane mode, and it still answers — with the live latency line (cold-start ms, first-token ms, tok/s) on screen.")}
-            </p>
-
-            {/* Loom embed slot — replace the placeholder below with the recorded video.
-                Record using the script at the repo's LOOM_SCRIPT.md, then paste the
-                Loom share iframe here:
-                <iframe src="https://www.loom.com/embed/<VIDEO_ID>" ... /> */}
-            <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-olive-300/70 dark:border-olive-700/70 bg-white/40 dark:bg-olive-800/30 p-10 text-center">
-              <div className="size-14 rounded-full bg-olive-800 dark:bg-olive-100 flex items-center justify-center">
-                <svg viewBox="0 0 24 24" className="size-6 fill-current text-olive-100 dark:text-olive-900" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 5v14l11-7z" />
-                </svg>
-              </div>
-              <p className="font-medium text-olive-700 dark:text-olive-200">{t("Loom walkthrough — 45 sec")}</p>
-              <p className="text-xs text-olive-600 dark:text-olive-400 max-w-md leading-snug">
-                <Rich text={t("Recording slot pending. The 45-second script (hook → offline toggle → live metrics → where to find me) is in the repo's <code>LOOM_SCRIPT.md</code> (a longer 6-min version is also there). Drop the Loom embed iframe in this card once recorded.")} tags={{ code: (part) => <code>{part}</code> }} />
-              </p>
-            </div>
-
-            <details className="rounded-2xl border border-olive-300/60 dark:border-olive-700/60 bg-white/50 dark:bg-olive-800/40 p-4">
-              <summary className="cursor-pointer font-medium text-sm text-olive-700 dark:text-olive-200">
-                {t("Recording checklist (the money shot is the airplane-mode toggle)")}
-              </summary>
-              <ul className="mt-3 flex flex-col gap-1.5 text-sm text-olive-600 dark:text-olive-300 list-disc list-inside">
-                <li>{t("App running on a real phone via Expo Go (Android w/ GPU ideal).")}</li>
-                <li>{t("One small model already downloaded (Qwen2.5-1.5B Q4_K_M, ~1 GB) — no WiFi wait on camera.")}</li>
-                <li>{t("Phone screen mirrored so the device + metrics line are visible.")}</li>
-                <li>{t("Tap Generate, let tokens stream, then toggle airplane mode and Generate again.")}</li>
-                <li><Rich text={t("Open <code>src/llm/OnDeviceLLM.ts</code> to highlight <code>n_gpu_layers: 99</code> + the latency measurement.")} tags={{ code: (part) => <code>{part}</code> }} /></li>
-                <li>{t("Switch to a second model, load, generate, read the new tok/s live.")}</li>
-                <li>{t("Title: “Private LLM inside React Native — fully offline, sub-2s cold start.”")}</li>
-              </ul>
-            </details>
-          </section>
-
-          <div className="animate-in animate-delay-4 w-full max-w-xl">
             <Divider />
           </div>
 

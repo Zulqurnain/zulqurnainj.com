@@ -6,7 +6,7 @@ Ini demo React Native yang bisa Anda jalankan sendiri: pilih model GGUF yang kec
 
 **Kontak:** zulqurnainjj@gmail.com | [LinkedIn](https://linkedin.com/in/zulqurnainj) | Kode: https://github.com/Zulqurnain/on-device-llm-rn
 
-## Teks bukti
+## Singkatnya
 
 Saya membangun AI mobile yang benar-benar berjalan di perangkat: demo React Native berbasis llama.rn/llama.cpp dengan kuantisasi Q4_K_M, latensi yang tampil di layar, dan tanpa data keluar saat inferensi — mode pesawat aktif pun AI-nya tetap menjawab.
 
@@ -24,10 +24,6 @@ Saya mencari peran senior di bidang AI + mobile yang mengutamakan privasi data, 
 | Offline / mode pesawat | ✓ | berfungsi setelah unduhan pertama |
 
 Angka ini adalah gambaran umum dari demo langsung di perangkat Android kelas menengah dengan offload GPU (1.5B Q4_K_M). Hasil sebenarnya bergantung pada SoC, ukuran model, dan kuantisasi. Jalankan repo-nya di perangkat Anda sendiri untuk mengukurnya.
-
-## Buktinya: offline, di depan kamera
-
-Bukti dalam 45 detik: ajukan pertanyaan ke aplikasi, aktifkan mode pesawat, dan aplikasinya tetap menjawab — dengan angka latensi real-time (cold start ms, token pertama ms, tok/s) di layar. (Video demonya segera hadir.)
 
 ## Cara kerjanya (versi 60 detik)
 
